@@ -1,0 +1,4 @@
+# Compound engineering when useful
+For broad work instruct Claude to map the existing system, compare significant options briefly, choose the simplest viable design, then implement and test in independent slices. No routine approval checkpoints for reversible work. Protect dirty files and concurrent changes. No destructive actions, publishing, messages, paid operations or changes to shared environments without explicit authorization.
+
+Parallelize independent discovery or disjoint implementations only when useful and available. Assign ownership, settle shared contracts, reconcile findings centrally and independently challenge the riskiest change. Run performance measurements without competing jobs. If solo, do a separate review pass. Record durable lessons only when warranted by scope. Stop on verified completion or a specific blocker; report partial results and the exact missing evidence.
